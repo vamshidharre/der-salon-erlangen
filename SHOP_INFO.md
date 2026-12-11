@@ -8,7 +8,7 @@ Sources: Google Maps listing and the salon's Shore booking page.
 - Old website: dersalonerlangen.de (does not resolve as of 2026-12-11)
 - Google: 4.9 from 396 reviews, https://maps.google.com/?cid=15904495034417755153
 - Booking: Shore, https://connect.shore.com/bookings/1920c135-0b2b-404a-a289-da38b9cc223a/services
-- Payment: cash only (stated on Shore)
+- Payment: cash and card (confirmed by you, 2026-12-11; the Shore booking page still says cash only)
 - Hours: Mon-Fri 9:00-18:30, Sat 9:00-18:00, Sun closed
 - Prices: from Shore, used verbatim in index.html (Strähnen Oberkopf: kurz 40 €, mittel 38 € as listed there)
 - Photos: `images/gallery/` originals from the Maps listing (owner and customer uploads); `images/web/` resized copies used by the site.
