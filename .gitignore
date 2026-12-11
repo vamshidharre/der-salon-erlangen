@@ -1,1 +1,6 @@
 .claude/
+_deploy/
+
+# Local Netlify folder
+.netlify
+images/instagram/

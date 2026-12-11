@@ -18,3 +18,8 @@ Sources: Google Maps listing and the salon's Shore booking page.
 - Instagram / social links, if any
 - A real before/after photo pair of the same client (the slider uses two different photos)
 - OK to use customer-uploaded photos; selfies showing faces were left out
+
+## Instagram (added 2026-12-11)
+- Profile: https://www.instagram.com/der_salonerlangen/ (73 posts). 26 photos saved; originals in `images/instagram/` (not in git), web copies `images/web/ig-*.jpg`.
+- Logo on Instagram: gold "BR" monogram, "DER SALON Basel" (Basel = owner's first name).
+- The Instagram bio links a different Shore booking page: `connect.shore.com/bookings/der-salon-f112f4a6-...`. The website still uses the Google Maps one (`1920c135-...`). Ask the salon which is current.
