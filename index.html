@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der Salon Erlangen</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#111;color:#eee;text-align:center}
+h1{margin:2rem 0 .5rem}p{color:#aaa}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px;padding:1rem}
+.g img{width:100%;aspect-ratio:3/4;object-fit:cover}
+</style>
+</head>
+<body>
+<h1>Der Salon Erlangen</h1>
+<p>Website in Arbeit · Nürnberger Str. 59, 91052 Erlangen</p>
+<div class="g" id="g"></div>
+<script>
+for(let i=1;i<=26;i++){const img=new Image();img.loading="lazy";img.alt="Der Salon";img.src=`images/gallery/salon-${String(i).padStart(2,"0")}.jpg`;document.getElementById("g").append(img)}
+</script>
+</body>
+</html>
