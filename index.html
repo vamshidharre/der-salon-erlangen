@@ -6,17 +6,20 @@
 <title>Der Salon Erlangen | Friseur für Schnitt &amp; Farbe in der Innenstadt</title>
 <meta name="description" content="Friseur Der Salon in Erlangen, Nürnberger Str. 59: Damen-, Herren- und Kinderschnitte, Farbe, Strähnen, Farbkorrektur und Haarbotox. 4,9 Sterne aus 396 Google-Bewertungen. Jetzt online Termin buchen.">
 <meta name="theme-color" content="#f6f1ea">
-<link rel="canonical" href="https://vamshidharre.github.io/der-salon-erlangen/">
+<link rel="canonical" href="https://der-salon-erlangen.netlify.app/">
+<link rel="alternate" hreflang="de" href="https://der-salon-erlangen.netlify.app/">
+<link rel="alternate" hreflang="en" href="https://der-salon-erlangen.netlify.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://der-salon-erlangen.netlify.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Der Salon Erlangen | Friseur für Schnitt & Farbe">
 <meta property="og:description" content="Persönliche Beratung, präzise Schnitte und Farbe, die zu Ihnen passt. 4,9 ★ auf Google.">
-<meta property="og:image" content="https://vamshidharre.github.io/der-salon-erlangen/images/web/salon-01.jpg">
+<meta property="og:image" content="https://der-salon-erlangen.netlify.app/images/web/salon-01.jpg">
 <meta property="og:locale" content="de_DE">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f1d1b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23c9a66b'%3EDS%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/cormorant-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="images/web/salon-01.jpg" as="image" fetchpriority="high">
-<link rel="stylesheet" href="css/styles.css?v=2">
+<link rel="stylesheet" href="css/styles.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
 <style>@media (prefers-reduced-motion:no-preference){.js [data-hero]{opacity:0}}</style>
 <script type="application/ld+json">
@@ -24,8 +27,8 @@
   "@context": "https://schema.org",
   "@type": "HairSalon",
   "name": "Der Salon",
-  "image": "https://vamshidharre.github.io/der-salon-erlangen/images/web/salon-01.jpg",
-  "url": "https://vamshidharre.github.io/der-salon-erlangen/",
+  "image": "https://der-salon-erlangen.netlify.app/images/web/salon-01.jpg",
+  "url": "https://der-salon-erlangen.netlify.app/",
   "telephone": "+49 9131 9741847",
   "priceRange": "€€",
   "currenciesAccepted": "EUR",
@@ -83,10 +86,16 @@
         <li><a href="#standort">Standort</a></li>
       </ul>
     </nav>
-    <a class="btn btn-dark btn-sm header-cta" href="https://connect.shore.com/bookings/1920c135-0b2b-404a-a289-da38b9cc223a/services" target="_blank" rel="noopener">
-      <svg aria-hidden="true"><use href="#i-cal"/></svg>Termin buchen
-    </a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen"><span></span></button>
+    <div class="header-end">
+      <div class="lang-switch" role="group" aria-label="Sprache">
+        <a href="./" hreflang="de" aria-current="page" aria-label="Deutsch">DE</a>
+        <a href="en/" hreflang="en" lang="en" aria-label="English">EN</a>
+      </div>
+      <a class="btn btn-dark btn-sm header-cta" href="https://connect.shore.com/bookings/1920c135-0b2b-404a-a289-da38b9cc223a/services" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-cal"/></svg>Termin buchen
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen"><span></span></button>
+    </div>
   </div>
 </header>
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
@@ -498,6 +507,6 @@
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="js/main.js?v=2" defer></script>
+<script src="js/main.js?v=3" defer></script>
 </body>
 </html>

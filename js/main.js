@@ -1,6 +1,10 @@
 (function () {
   'use strict';
 
+  var en = document.documentElement.lang === 'en';
+  var t = en
+    ? { open: 'Open menu', close: 'Close menu', openUntil: 'Open today until ', closed: 'Closed now', map: 'Map: Der Salon, Nürnberger Str. 59, Erlangen' }
+    : { open: 'Menü öffnen', close: 'Menü schließen', openUntil: 'Heute geöffnet bis ', closed: 'Jetzt geschlossen', map: 'Karte: Der Salon, Nürnberger Str. 59, Erlangen' };
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
   if (!hasGsap) document.documentElement.classList.remove('js');
@@ -16,7 +20,7 @@
   var mobileNav = document.getElementById('mobile-nav');
   function setMenu(open) {
     menuBtn.setAttribute('aria-expanded', String(open));
-    menuBtn.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+    menuBtn.setAttribute('aria-label', open ? t.close : t.open);
     mobileNav.hidden = !open;
     if (open) header.classList.add('is-scrolled'); else onScroll();
   }
@@ -90,10 +94,10 @@
     var h = hours[day];
     if (h && mins >= h[0] && mins < h[1]) {
       var close = h[1];
-      status.textContent = 'Heute geöffnet bis ' + Math.floor(close / 60) + ':' + String(close % 60).padStart(2, '0');
+      status.textContent = t.openUntil + Math.floor(close / 60) + ':' + String(close % 60).padStart(2, '0');
       status.className = 'status open';
     } else {
-      status.textContent = 'Jetzt geschlossen';
+      status.textContent = t.closed;
       status.className = 'status closed';
     }
   })();
@@ -104,7 +108,7 @@
     var wrap = document.getElementById('map-consent').parentNode;
     var iframe = document.createElement('iframe');
     iframe.src = 'https://maps.google.com/maps?q=Der%20Salon%2C%20N%C3%BCrnberger%20Str.%2059%2C%2091052%20Erlangen&z=16&output=embed';
-    iframe.title = 'Karte: Der Salon, Nürnberger Str. 59, Erlangen';
+    iframe.title = t.map;
     iframe.loading = 'lazy';
     iframe.referrerPolicy = 'no-referrer-when-downgrade';
     wrap.innerHTML = '';
