@@ -17,8 +17,8 @@
 <meta property="og:locale" content="en_GB">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23c9a66b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%230d0c0b'%3EDS%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../images/web/ig-09-hero.jpg" as="image" fetchpriority="high">
-<link rel="stylesheet" href="../css/styles.css?v=8">
+<link rel="preload" href="../images/web/hero-salon-wide.jpg" as="image" media="(min-width: 700px)" fetchpriority="high">
+<link rel="stylesheet" href="../css/styles.css?v=9">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -91,50 +91,38 @@
 
 <!-- Hero -->
 <section class="hero" aria-labelledby="hero-title">
-  <p class="hero-word" aria-hidden="true"><span class="ln" data-hero-word>Der</span><span class="gap"></span><span class="ln" data-hero-word>Salon</span></p>
-  <figure class="hero-photo" data-hero-photo>
-    <img src="../images/web/ig-09-hero.jpg" width="640" height="660" alt="Long waves with cool chai-blonde balayage, styled at Der Salon" fetchpriority="high">
-  </figure>
-  <span class="sticker sticker-gold st-1" data-sticker>Balayage ✦ Glossing</span>
-  <span class="sticker sticker-cream st-2" data-sticker>Advice first, then the cut</span>
-  <a class="badge" data-sticker href="https://maps.google.com/?cid=15904495034417755153" target="_blank" rel="noopener" aria-label="Rated 4.9 out of 5 from 396 Google reviews, view on Google">
-    <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ring-en" d="M50 50 m-40 0 a40 40 0 1 1 80 0 a40 40 0 1 1 -80 0"/></defs><text fill="currentColor"><textPath href="#ring-en">Google · 396 reviews · Google · 396 reviews · Google ·</textPath></text></svg>
-    <span class="badge-core"><strong>4.9</strong><span>★★★★★</span></span>
-  </a>
-  <div class="wrap hero-foot">
-    <div class="hero-intro">
-      <h1 id="hero-title" data-hero>Der Salon Erlangen. <em>Cuts, colour &amp; balayage</em> with time for you.</h1>
-      <p data-hero>Women, men and kids, right in Erlangen city centre. Honest advice, bold colour and precise cuts.</p>
-      <div class="hero-ctas" data-hero>
-        <a class="btn btn-gold" href="https://connect.shore.com/bookings/1920c135-0b2b-404a-a289-da38b9cc223a/services" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Book now</a>
-        <a class="btn btn-line" href="#leistungen">See prices<svg class="ic arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
+  <picture class="hero-media" data-hero-photo>
+    <source media="(max-width: 699px)" srcset="../images/web/hero-salon-tall.jpg" width="900" height="1200">
+    <img src="../images/web/hero-salon-wide.jpg" width="1500" height="960" alt="Inside Der Salon in Erlangen: mirrors, styling chairs and the gold Der Salon logo on the wall" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-content">
+    <p class="hero-kicker" data-hero>Hair salon in Erlangen city centre</p>
+    <h1 id="hero-title" data-hero>Cuts, colour &amp; balayage.<br><em>With time for you.</em></h1>
+    <p class="hero-lead" data-hero>For women, men and kids. Honest advice and careful work.</p>
+    <div class="hero-ctas" data-hero>
+      <a class="btn btn-gold" href="https://connect.shore.com/bookings/1920c135-0b2b-404a-a289-da38b9cc223a/services" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Book now</a>
+      <a class="btn btn-line" href="#leistungen">See prices<svg class="ic arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
-    <div class="scroll-cue mono" data-hero aria-hidden="true">Scroll<i></i></div>
-    <div class="hero-meta mono" data-hero>
-      <span>Mon–Fri 9–18:30 · Sat 9–18</span>
-      <span>Cash &amp; card</span>
-      <span>Nürnberger Str. 59</span>
-    </div>
+    <p class="hero-meta" data-hero><span>Nürnberger Str. 59</span><span>Mon–Fri 9–18:30 · Sat 9–18</span><a href="https://maps.google.com/?cid=15904495034417755153" target="_blank" rel="noopener">★ 4.9 · 396 Google reviews</a></p>
   </div>
 </section>
 
 <!-- Looks -->
 <section class="section dark looks" id="looks" aria-labelledby="looks-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(01)</b> Signature Looks</span><span class="rail-count">01 / 06</span></div>
+    <div class="sec-top label"><span>Work from the salon</span><span class="rail-count">01 / 06</span></div>
     <div class="looks-head">
       <h2 id="looks-title" class="h-xl" data-reveal>Real work, <em>real hair.</em></h2>
       <p data-reveal>Every photo comes from our salon and our Instagram. No stock images.</p>
     </div>
   </div>
   <div class="rail" tabindex="0" role="region" aria-label="Signature looks, scrolls horizontally">
-    <article class="look"><img src="../images/web/ig-48.jpg" width="1080" height="1080" loading="lazy" alt="Long, softly waved hair with balayage from dark to light blonde"><span class="look-num">01</span><span class="look-tag">Colour</span><div class="look-body"><h3>Balayage</h3><p>Hand-painted blends that grow out softly.</p></div></article>
-    <article class="look"><img src="../images/web/ig-46.jpg" width="1080" height="1080" loading="lazy" alt="Light blonde with glossy waves after a glossing"><span class="look-num">02</span><span class="look-tag">€40</span><div class="look-body"><h3>Glossing</h3><p>A fresh tone and mirror shine in 20 minutes.</p></div></article>
-    <article class="look"><img src="../images/web/ig-50.jpg" width="1200" height="1200" loading="lazy" alt="Wavy hair before, straight hair after protein straightening"><span class="look-num">03</span><span class="look-tag">from €190</span><div class="look-body"><h3>Smoothing</h3><p>Protein straightening that lasts for months.</p></div></article>
-    <article class="look"><img src="../images/web/ig-01.jpg" width="640" height="1136" loading="lazy" alt="Dark hair with golden blonde highlights and layers"><span class="look-num">04</span><span class="look-tag">from €38</span><div class="look-body"><h3>Highlights</h3><p>Foil highlights, from the top section to full head.</p></div></article>
-    <article class="look"><img src="../images/web/ig-58.jpg" width="679" height="679" loading="lazy" alt="Long hair in bold pink and rose"><span class="look-num">05</span><span class="look-tag">Colour</span><div class="look-body"><h3>Bold colour</h3><p>Red, pink, copper: we do loud colour too.</p></div></article>
-    <article class="look"><img src="../images/web/ig-56.jpg" width="1200" height="1200" loading="lazy" alt="Men's cuts with curls on top and a short fade on the sides"><span class="look-num">06</span><span class="look-tag">from €15</span><div class="look-body"><h3>Men &amp; fades</h3><p>Clean blends, beard on request.</p></div></article>
+    <article class="look"><img src="../images/web/ig-48.jpg" width="1080" height="1080" loading="lazy" alt="Long, softly waved hair with balayage from dark to light blonde"><span class="look-tag">Colour</span><div class="look-body"><h3>Balayage</h3><p>Hand-painted blends that grow out softly.</p></div></article>
+    <article class="look"><img src="../images/web/ig-46.jpg" width="1080" height="1080" loading="lazy" alt="Light blonde with glossy waves after a glossing"><span class="look-tag">€40</span><div class="look-body"><h3>Glossing</h3><p>A fresh tone and mirror shine in 20 minutes.</p></div></article>
+    <article class="look"><img src="../images/web/ig-50.jpg" width="1200" height="1200" loading="lazy" alt="Wavy hair before, straight hair after protein straightening"><span class="look-tag">from €190</span><div class="look-body"><h3>Smoothing</h3><p>Protein straightening that lasts for months.</p></div></article>
+    <article class="look"><img src="../images/web/ig-01.jpg" width="640" height="1136" loading="lazy" alt="Dark hair with golden blonde highlights and layers"><span class="look-tag">from €38</span><div class="look-body"><h3>Highlights</h3><p>Foil highlights, from the top section to full head.</p></div></article>
+    <article class="look"><img src="../images/web/ig-58.jpg" width="679" height="679" loading="lazy" alt="Long hair in bold pink and rose"><span class="look-tag">Colour</span><div class="look-body"><h3>Bold colour</h3><p>Red, pink, copper: we do loud colour too.</p></div></article>
+    <article class="look"><img src="../images/web/ig-56.jpg" width="1200" height="1200" loading="lazy" alt="Men's cuts with curls on top and a short fade on the sides"><span class="look-tag">from €15</span><div class="look-body"><h3>Men &amp; fades</h3><p>Clean blends, beard on request.</p></div></article>
   </div>
   <div class="wrap">
     <div class="rail-hint mono"><span>Drag or scroll</span><span class="rail-progress" aria-hidden="true"><i></i></span><a href="https://www.instagram.com/der_salonerlangen/" target="_blank" rel="noopener">@der_salonerlangen ↗</a></div>
@@ -144,7 +132,7 @@
 <!-- Before / after -->
 <section class="section" aria-labelledby="ba-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(02)</b> Before / after</span><span>Hair botox</span></div>
+    <div class="sec-top label"><span>Before / after</span><span>Hair botox</span></div>
     <div class="ba-grid">
       <div class="ba-copy">
         <h2 id="ba-title" class="h-xl" data-reveal>From frizz <em>to gloss.</em></h2>
@@ -170,7 +158,7 @@
 <!-- Prices -->
 <section class="section" id="leistungen" aria-labelledby="svc-title" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(03)</b> Prices</span><span>Selection · incl. VAT</span></div>
+    <div class="sec-top label"><span>Prices</span><span>Selection · incl. VAT</span></div>
     <h2 id="svc-title" class="h-xl" data-reveal>Popular services, <em>fair prices.</em></h2>
     <ul class="price-grid" data-reveal>
         <li><span>Women: wash, cut &amp; blow-dry</span><strong>from €37</strong></li>
@@ -192,7 +180,7 @@
 <!-- Reviews -->
 <section class="section dark" id="bewertungen" aria-labelledby="rev-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(04)</b> Reviews</span><span>Google reviews</span></div>
+    <div class="sec-top label"><span>Reviews</span><span>Google reviews</span></div>
     <div class="rev-top">
       <h2 id="rev-title" class="h-xl" data-reveal>In their <em>own words.</em></h2>
       <div class="score" data-reveal>
@@ -220,7 +208,7 @@
 <!-- Visit -->
 <section class="section dark" id="standort" aria-labelledby="loc-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(05)</b> Visit</span><span>Erlangen city centre</span></div>
+    <div class="sec-top label"><span>Visit</span><span>Erlangen city centre</span></div>
     <h2 id="loc-title" class="sr-only">Location and opening hours</h2>
     <div class="visit-grid">
       <div>
@@ -297,7 +285,6 @@
         </ul>
       </div>
     </div>
-    <p class="footer-word" aria-hidden="true">Der Salon</p>
     <div class="footer-bottom">
       <span>© 2026 Der Salon Erlangen</span>
       <span><a href="../impressum.html">Legal notice (German)</a> · <a href="../datenschutz.html">Privacy policy (German)</a></span>
@@ -313,6 +300,6 @@
 
 <script src="../vendor/gsap.min.js" defer></script>
 <script src="../vendor/ScrollTrigger.min.js" defer></script>
-<script src="../js/main.js?v=6" defer></script>
+<script src="../js/main.js?v=7" defer></script>
 </body>
 </html>

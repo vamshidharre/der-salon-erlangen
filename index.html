@@ -17,8 +17,8 @@
 <meta property="og:locale" content="de_DE">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23c9a66b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%230d0c0b'%3EDS%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/web/ig-09-hero.jpg" as="image" fetchpriority="high">
-<link rel="stylesheet" href="css/styles.css?v=8">
+<link rel="preload" href="images/web/hero-salon-wide.jpg" as="image" media="(min-width: 700px)" fetchpriority="high">
+<link rel="stylesheet" href="css/styles.css?v=9">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -91,50 +91,38 @@
 
 <!-- Hero -->
 <section class="hero" aria-labelledby="hero-title">
-  <p class="hero-word" aria-hidden="true"><span class="ln" data-hero-word>Der</span><span class="gap"></span><span class="ln" data-hero-word>Salon</span></p>
-  <figure class="hero-photo" data-hero-photo>
-    <img src="images/web/ig-09-hero.jpg" width="640" height="660" alt="Lange Wellen mit Balayage in kühlem Chai-Blond, gestylt bei Der Salon" fetchpriority="high">
-  </figure>
-  <span class="sticker sticker-gold st-1" data-sticker>Balayage ✦ Glossing</span>
-  <span class="sticker sticker-cream st-2" data-sticker>Erst beraten, dann schneiden</span>
-  <a class="badge" data-sticker href="https://maps.google.com/?cid=15904495034417755153" target="_blank" rel="noopener" aria-label="4,9 von 5 Sternen aus 396 Google-Bewertungen, auf Google ansehen">
-    <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ring-de" d="M50 50 m-40 0 a40 40 0 1 1 80 0 a40 40 0 1 1 -80 0"/></defs><text fill="currentColor"><textPath href="#ring-de">Google · 396 Bewertungen · Google · 396 Bewertungen ·</textPath></text></svg>
-    <span class="badge-core"><strong>4,9</strong><span>★★★★★</span></span>
-  </a>
-  <div class="wrap hero-foot">
-    <div class="hero-intro">
-      <h1 id="hero-title" data-hero>Der Salon Erlangen. <em>Schnitt, Farbe &amp; Balayage</em> mit Zeit für Sie.</h1>
-      <p data-hero>Damen, Herren und Kinder, mitten in der Erlanger Innenstadt. Wir beraten ehrlich, färben mutig und schneiden präzise.</p>
-      <div class="hero-ctas" data-hero>
-        <a class="btn btn-gold" href="https://connect.shore.com/bookings/1920c135-0b2b-404a-a289-da38b9cc223a/services" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Termin buchen</a>
-        <a class="btn btn-line" href="#leistungen">Preise ansehen<svg class="ic arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
+  <picture class="hero-media" data-hero-photo>
+    <source media="(max-width: 699px)" srcset="images/web/hero-salon-tall.jpg" width="900" height="1200">
+    <img src="images/web/hero-salon-wide.jpg" width="1500" height="960" alt="Innenansicht von Der Salon in Erlangen: Spiegel, Friseurstühle und das goldene Der-Salon-Logo an der Wand" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-content">
+    <p class="hero-kicker" data-hero>Friseur in der Erlanger Innenstadt</p>
+    <h1 id="hero-title" data-hero>Schnitt, Farbe &amp; Balayage.<br><em>Mit Zeit für Sie.</em></h1>
+    <p class="hero-lead" data-hero>Für Damen, Herren und Kinder. Wir beraten ehrlich und arbeiten sorgfältig.</p>
+    <div class="hero-ctas" data-hero>
+      <a class="btn btn-gold" href="https://connect.shore.com/bookings/1920c135-0b2b-404a-a289-da38b9cc223a/services" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Termin buchen</a>
+      <a class="btn btn-line" href="#leistungen">Preise ansehen<svg class="ic arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
-    <div class="scroll-cue mono" data-hero aria-hidden="true">Scrollen<i></i></div>
-    <div class="hero-meta mono" data-hero>
-      <span>Mo–Fr 9–18:30 · Sa 9–18</span>
-      <span>Bar &amp; Karte</span>
-      <span>Nürnberger Str. 59</span>
-    </div>
+    <p class="hero-meta" data-hero><span>Nürnberger Str. 59</span><span>Mo–Fr 9–18:30 · Sa 9–18</span><a href="https://maps.google.com/?cid=15904495034417755153" target="_blank" rel="noopener">★ 4,9 · 396 Google-Bewertungen</a></p>
   </div>
 </section>
 
 <!-- Looks -->
 <section class="section dark looks" id="looks" aria-labelledby="looks-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(01)</b> Signature Looks</span><span class="rail-count">01 / 06</span></div>
+    <div class="sec-top label"><span>Arbeiten aus dem Salon</span><span class="rail-count">01 / 06</span></div>
     <div class="looks-head">
       <h2 id="looks-title" class="h-xl" data-reveal>Echte Arbeit, <em>echte Haare.</em></h2>
       <p data-reveal>Alle Fotos stammen aus unserem Salon und von unserem Instagram. Keine Stockbilder.</p>
     </div>
   </div>
   <div class="rail" tabindex="0" role="region" aria-label="Signature Looks, horizontal scrollbar">
-    <article class="look"><img src="images/web/ig-48.jpg" width="1080" height="1080" loading="lazy" alt="Lange, weich gewellte Haare mit Balayage von Dunkelblond zu Hellblond"><span class="look-num">01</span><span class="look-tag">Farbe</span><div class="look-body"><h3>Balayage</h3><p>Handgemalte Übergänge, weich herausgewachsen.</p></div></article>
-    <article class="look"><img src="images/web/ig-46.jpg" width="1080" height="1080" loading="lazy" alt="Helles Blond mit glänzenden Wellen nach einem Glossing"><span class="look-num">02</span><span class="look-tag">40 €</span><div class="look-body"><h3>Glossing</h3><p>Frischer Ton und Spiegelglanz in 20 Minuten.</p></div></article>
-    <article class="look"><img src="images/web/ig-50.jpg" width="1200" height="1200" loading="lazy" alt="Vorher gewelltes, nachher glattes Haar nach Protein-Glättung"><span class="look-num">03</span><span class="look-tag">ab 190 €</span><div class="look-body"><h3>Glättung</h3><p>Dauerhafte Protein-Glättung für Monate.</p></div></article>
-    <article class="look"><img src="images/web/ig-01.jpg" width="640" height="1136" loading="lazy" alt="Dunkles Haar mit goldblonden Strähnen und Stufen"><span class="look-num">04</span><span class="look-tag">ab 38 €</span><div class="look-body"><h3>Strähnen</h3><p>Foliensträhnen vom Oberkopf bis zum ganzen Kopf.</p></div></article>
-    <article class="look"><img src="images/web/ig-58.jpg" width="679" height="679" loading="lazy" alt="Lange Haare in kräftigem Pink und Rosa"><span class="look-num">05</span><span class="look-tag">Farbe</span><div class="look-body"><h3>Mut zur Farbe</h3><p>Rot, Pink, Kupfer: wir färben auch laut.</p></div></article>
-    <article class="look"><img src="images/web/ig-56.jpg" width="1200" height="1200" loading="lazy" alt="Herrenschnitte mit Locken oben und kurzem Fade an den Seiten"><span class="look-num">06</span><span class="look-tag">ab 15 €</span><div class="look-body"><h3>Herren &amp; Fade</h3><p>Saubere Übergänge, Bart inklusive auf Wunsch.</p></div></article>
+    <article class="look"><img src="images/web/ig-48.jpg" width="1080" height="1080" loading="lazy" alt="Lange, weich gewellte Haare mit Balayage von Dunkelblond zu Hellblond"><span class="look-tag">Farbe</span><div class="look-body"><h3>Balayage</h3><p>Handgemalte Übergänge, weich herausgewachsen.</p></div></article>
+    <article class="look"><img src="images/web/ig-46.jpg" width="1080" height="1080" loading="lazy" alt="Helles Blond mit glänzenden Wellen nach einem Glossing"><span class="look-tag">40 €</span><div class="look-body"><h3>Glossing</h3><p>Frischer Ton und Spiegelglanz in 20 Minuten.</p></div></article>
+    <article class="look"><img src="images/web/ig-50.jpg" width="1200" height="1200" loading="lazy" alt="Vorher gewelltes, nachher glattes Haar nach Protein-Glättung"><span class="look-tag">ab 190 €</span><div class="look-body"><h3>Glättung</h3><p>Dauerhafte Protein-Glättung für Monate.</p></div></article>
+    <article class="look"><img src="images/web/ig-01.jpg" width="640" height="1136" loading="lazy" alt="Dunkles Haar mit goldblonden Strähnen und Stufen"><span class="look-tag">ab 38 €</span><div class="look-body"><h3>Strähnen</h3><p>Foliensträhnen vom Oberkopf bis zum ganzen Kopf.</p></div></article>
+    <article class="look"><img src="images/web/ig-58.jpg" width="679" height="679" loading="lazy" alt="Lange Haare in kräftigem Pink und Rosa"><span class="look-tag">Farbe</span><div class="look-body"><h3>Mut zur Farbe</h3><p>Rot, Pink, Kupfer: wir färben auch laut.</p></div></article>
+    <article class="look"><img src="images/web/ig-56.jpg" width="1200" height="1200" loading="lazy" alt="Herrenschnitte mit Locken oben und kurzem Fade an den Seiten"><span class="look-tag">ab 15 €</span><div class="look-body"><h3>Herren &amp; Fade</h3><p>Saubere Übergänge, Bart inklusive auf Wunsch.</p></div></article>
   </div>
   <div class="wrap">
     <div class="rail-hint mono"><span>Ziehen oder scrollen</span><span class="rail-progress" aria-hidden="true"><i></i></span><a href="https://www.instagram.com/der_salonerlangen/" target="_blank" rel="noopener">@der_salonerlangen ↗</a></div>
@@ -144,7 +132,7 @@
 <!-- Before / after -->
 <section class="section" aria-labelledby="ba-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(02)</b> Vorher / Nachher</span><span>Haarbotox</span></div>
+    <div class="sec-top label"><span>Vorher / Nachher</span><span>Haarbotox</span></div>
     <div class="ba-grid">
       <div class="ba-copy">
         <h2 id="ba-title" class="h-xl" data-reveal>Von Frizz <em>zu Glanz.</em></h2>
@@ -170,7 +158,7 @@
 <!-- Prices -->
 <section class="section" id="leistungen" aria-labelledby="svc-title" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(03)</b> Preise</span><span>Auszug · inkl. MwSt.</span></div>
+    <div class="sec-top label"><span>Preise</span><span>Auszug · inkl. MwSt.</span></div>
     <h2 id="svc-title" class="h-xl" data-reveal>Beliebte Leistungen, <em>faire Preise.</em></h2>
     <ul class="price-grid" data-reveal>
         <li><span>Damen: Waschen, Schneiden, Föhnen</span><strong>ab 37 €</strong></li>
@@ -192,7 +180,7 @@
 <!-- Reviews -->
 <section class="section dark" id="bewertungen" aria-labelledby="rev-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(04)</b> Stimmen</span><span>Google-Bewertungen</span></div>
+    <div class="sec-top label"><span>Stimmen</span><span>Google-Bewertungen</span></div>
     <div class="rev-top">
       <h2 id="rev-title" class="h-xl" data-reveal>In ihren <em>eigenen Worten.</em></h2>
       <div class="score" data-reveal>
@@ -220,7 +208,7 @@
 <!-- Visit -->
 <section class="section dark" id="standort" aria-labelledby="loc-title">
   <div class="wrap">
-    <div class="sec-top label"><span><b>(05)</b> Besuch</span><span>Erlangen Innenstadt</span></div>
+    <div class="sec-top label"><span>Besuch</span><span>Erlangen Innenstadt</span></div>
     <h2 id="loc-title" class="sr-only">Standort und Öffnungszeiten</h2>
     <div class="visit-grid">
       <div>
@@ -297,7 +285,6 @@
         </ul>
       </div>
     </div>
-    <p class="footer-word" aria-hidden="true">Der Salon</p>
     <div class="footer-bottom">
       <span>© 2026 Der Salon Erlangen</span>
       <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
@@ -313,6 +300,6 @@
 
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="js/main.js?v=6" defer></script>
+<script src="js/main.js?v=7" defer></script>
 </body>
 </html>
