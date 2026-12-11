@@ -83,7 +83,7 @@
   var mm = gsap.matchMedia();
 
   mm.add('(prefers-reduced-motion: no-preference)', function () {
-    gsap.set('[data-hero-photo]', { x: 0, y: 0, xPercent: -50, yPercent: -52 });
+    gsap.set('[data-hero-photo]', { x: 0, y: 0, xPercent: window.matchMedia('(max-width: 899px)').matches ? 0 : -50, yPercent: 0 });
     gsap.timeline({ defaults: { ease: 'expo.out' } })
       .from('.hero-word .ch', { yPercent: 115, duration: 1.2, stagger: 0.045 })
       .fromTo('[data-hero-photo]', { clipPath: 'inset(100% 0% 0% 0% round 999px 999px 28px 28px)', scale: 1.12 }, { clipPath: 'inset(0% 0% 0% 0% round 999px 999px 28px 28px)', scale: 1, duration: 1.3 }, 0.1)
